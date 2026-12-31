@@ -80,6 +80,11 @@ An office's own approved brand rules override 3 to 5, never 1 or 2.
 - Put the two or three most used services first in solid blue tiles (`.tiles.main`), chosen from the office's usage data when it exists. The rest are white. Avoid leaving one tile alone on a desktop row.
 - Use a different, meaningful icon for each service, hidden from screen readers. Low-bandwidth mode drops the icons and keeps the tiles.
 
+**What to have ready:** put it before the steps, and split it by who is applying (`.ready`). Never list one group's items and leave the others in a closing sentence.
+- Main group: `.needs` list with an icon, a bold name and one short detail (required, size limit, why it is needed). No ticks, which look like finished items, and no border or arrow, because these are not links.
+- Other groups: one tile each, naming their key documents and opening their own form. Leave this column out if everyone needs the same things.
+- Take requirements only from the office's own forms or rules. Use a `[placeholder]` for anything unconfirmed.
+
 **Steps:** for a process ("how to apply"), use a numbered list (`<ol class="steps" role="list">`): solid blue discs joined by a thin line.
 - Add `.across` for three or four short steps on the homepage; it runs left to right on wide screens and down the page on phones. Use the plain version beside a form or for longer steps.
 - Each step is a short action, with one line of detail if needed. No border, arrow or hover, so steps never look like clickable tiles.

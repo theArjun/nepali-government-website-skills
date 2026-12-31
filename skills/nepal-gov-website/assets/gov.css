@@ -130,6 +130,17 @@ html:not(.js) .text-size { display: none; }
 .main .tile::after { border-color: #fff; }
 .main .tile svg { width: 56px; height: 56px; background: #fff; }
 .main .tile:hover { background: var(--gov-blue-deep); }
+/* What to have ready: .needs lists the main group's items (not clickable); other groups get tiles beside it. */
+.ready { display: grid; grid-template-columns: minmax(0, 1fr); gap: 32px 64px; }
+.ready h3 { margin-bottom: 16px; font-size: 1.125rem; font-weight: 700; }
+.ready .tiles { grid-template-columns: 1fr; gap: 12px; }
+.needs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px 32px; margin-bottom: 24px; }
+.needs li { display: flex; gap: 16px; }
+.needs strong, .needs span span { display: block; }
+.needs strong { font-weight: 600; }
+.needs span span { color: var(--gov-muted); }
+.needs svg { flex: none; width: 48px; height: 48px; padding: 11px; border-radius: 50%; background: var(--gov-tint-2); fill: none; stroke: var(--gov-blue); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+@media (min-width: 992px) { .ready { grid-template-columns: minmax(0, 8fr) minmax(0, 5fr); } }
 /* Numbered steps: discs joined by a line, never boxed like a tile. Down the page, or .across (3 or 4 short steps) on wide screens. */
 .steps { counter-reset: s; margin: 0; padding: 0; list-style: none; }
 .steps li { counter-increment: s; position: relative; min-height: 76px; padding: 12px 0 28px 64px; }
