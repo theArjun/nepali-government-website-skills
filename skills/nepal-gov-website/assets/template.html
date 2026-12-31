@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!-- Local level (पालिका)? Set data-tier="local" on <html>. Replace every [bracketed] value; never publish invented ones. -->
+<html lang="ne">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>[कार्यालयको नाम] | नेपाल सरकार</title>
+<meta name="description" content="[कार्यालयले दिने सेवाको एक वाक्यको विवरण]">
+<link rel="alternate" hreflang="ne" href="/">
+<link rel="alternate" hreflang="en" href="/en/">
+<!-- Production: self-host Mukta (Open Font License) as WOFF2 instead of these two lines. -->
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="gov.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">मुख्य सामग्रीमा जानुहोस्</a>
+<header>
+  <div class="identity"><div class="wrap">
+    <a class="brand" href="/">
+      <!-- Emblem: use the office's official file, e.g. <img src="/emblem.svg" alt="नेपाल सरकारको निशान छाप" width="86" height="76"> -->
+      <span><span>नेपाल सरकार</span><strong>[कार्यालयको नाम]</strong><span>[ठेगाना]</span></span>
+    </a>
+    <div class="tools">
+      <!-- Render the date on the server from an official Bikram Sambat table. -->
+      <span>वि.सं. <time datetime="[YYYY-MM-DD]">[२०XX महिना गते, बार]</time></span>
+      <span role="group" aria-label="अक्षरको आकार">
+        <button type="button" data-size="-1" aria-label="अक्षर सानो बनाउनुहोस्">A−</button>
+        <button type="button" data-size="0" aria-label="अक्षर सामान्य बनाउनुहोस्">A</button>
+        <button type="button" data-size="1" aria-label="अक्षर ठूलो बनाउनुहोस्">A+</button>
+      </span>
+      <a href="?lite=1">न्यून ब्यान्डविथ</a>
+      <a href="/en/" lang="en" hreflang="en">English</a>
+    </div>
+  </div></div>
+  <nav class="nav" aria-label="मुख्य"><div class="wrap">
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-list">मेनु</button>
+    <ul class="nav-list" id="nav-list">
+      <li><a href="/" aria-current="page">गृहपृष्ठ</a></li>
+      <li><button type="button" aria-expanded="false" aria-controls="nav-about">हाम्रो बारेमा</button>
+        <ul id="nav-about">
+          <li><a href="/about">परिचय</a></li>
+          <li><a href="/structure">संगठन संरचना</a></li>
+          <li><a href="/staff">पदाधिकारी र कर्मचारी</a></li>
+        </ul></li>
+      <li><a href="/services">सेवाहरू</a></li>
+      <li><button type="button" aria-expanded="false" aria-controls="nav-info">सूचना केन्द्र</button>
+        <ul id="nav-info">
+          <li><a href="/notices">सूचना</a></li>
+          <li><a href="/press">प्रेस विज्ञप्ति</a></li>
+          <li><a href="/tenders">बोलपत्र</a></li>
+          <li><a href="/rti">स्वतः प्रकाशन</a></li>
+        </ul></li>
+      <li><a href="/laws">ऐन, नियम र निर्देशिका</a></li>
+      <li><a href="/publications">प्रकाशन</a></li>
+      <li><a href="/contact">सम्पर्क</a></li>
+    </ul>
+    <form class="search" role="search" action="/search">
+      <label class="visually-hidden" for="q">यो साइटमा खोज्नुहोस्</label>
+      <input id="q" name="q" type="search" placeholder="खोज्नुहोस्">
+      <button class="btn" type="submit">खोज</button>
+    </form>
+  </div></nav>
+</header>
+
+<main id="main" tabindex="-1">
+  <div class="wrap">
+    <h1 class="visually-hidden">[कार्यालयको नाम]</h1>
+    <div class="notice"><strong>महत्त्वपूर्ण सूचना</strong> <a href="/notices/1">[सबैभन्दा महत्त्वपूर्ण एउटा सूचना]</a></div>
+  </div>
+
+  <section class="section" aria-labelledby="s-services"><div class="wrap">
+    <h2 class="title" id="s-services">हाम्रा सेवाहरू</h2>
+    <ul class="grid">
+      <li class="card"><h3><a href="/services/1">[सेवाको नाम]</a></h3><p>[कसले, के लागि प्रयोग गर्ने]</p></li>
+      <li class="card"><h3><a href="/charter">नागरिक बडापत्र</a></h3><p>सेवा, शुल्क, समय र जिम्मेवार कर्मचारी</p></li>
+      <li class="card"><h3><a href="/forms">फाराम डाउनलोड</a></h3><p>निवेदनका नमुना फारामहरू</p></li>
+      <li class="card"><h3><a href="/grievance">गुनासो र सुझाव</a></h3><p>गुनासो दर्ता गर्नुहोस्</p></li>
+    </ul>
+  </div></section>
+
+  <section class="section tint" aria-labelledby="s-news"><div class="wrap">
+    <h2 class="title" id="s-news">सूचना तथा समाचार</h2>
+    <ul class="updates grid two">
+      <li><a href="/notices/1">[सूचनाको शीर्षक]</a><p class="meta"><time datetime="[YYYY-MM-DD]">[२०XX महिना गते]</time> · PDF, [आकार]</p></li>
+      <li><a href="/notices/2">[सूचनाको शीर्षक]</a><p class="meta"><time datetime="[YYYY-MM-DD]">[२०XX महिना गते]</time></p></li>
+    </ul>
+    <a class="btn" href="/notices">सबै सूचना हेर्नुहोस्</a>
+  </div></section>
+
+  <section class="section" aria-labelledby="s-people"><div class="wrap">
+    <h2 class="title" id="s-people">सम्पर्क अधिकारी</h2>
+    <ul class="grid">
+      <li class="card official"><div><h3>[नाम]</h3><p>कार्यालय प्रमुख</p><p>[फोन]</p><p>[इमेल]</p></div></li>
+      <li class="card official"><div><h3>[नाम]</h3><p>प्रवक्ता</p><p>[फोन]</p><p>[इमेल]</p></div></li>
+      <li class="card official"><div><h3>[नाम]</h3><p>सूचना अधिकारी</p><p>[फोन]</p><p>[इमेल]</p></div></li>
+      <li class="card official"><div><h3>[नाम]</h3><p>गुनासो सुन्ने अधिकारी</p><p>[फोन]</p><p>[इमेल]</p></div></li>
+    </ul>
+  </div></section>
+</main>
+
+<footer class="footer"><div class="wrap">
+  <div class="grid">
+    <section><h2>सम्पर्क ठेगाना</h2><p>[कार्यालयको नाम]</p><p>[ठेगाना]</p><p>[फोन]</p><p>[इमेल]@[कार्यालय].gov.np</p></section>
+    <section><h2>कार्यालय समय</h2><p>[जाडो: मिति, बार र समय]</p><p>[गर्मी: मिति, बार र समय]</p></section>
+    <section><h2>महत्त्वपूर्ण लिङ्कहरू</h2><ul>
+      <li><a href="https://gunaso.opmcm.gov.np/">हेलो सरकार</a></li>
+      <li><a href="[URL]">[माथिल्लो मन्त्रालय वा विभाग]</a></li>
+      <li><a href="/faq">बारम्बार सोधिने प्रश्न</a></li>
+      <li><a href="/sitemap">साइट म्याप</a></li>
+    </ul></section>
+  </div>
+  <p class="legal">© [कार्यालयको नाम] · <a href="/privacy">गोपनीयता नीति</a> · <a href="/accessibility">पहुँचयोग्यता</a> · अन्तिम अद्यावधिक: <time datetime="[YYYY-MM-DD]">[२०XX महिना गते]</time></p>
+</div></footer>
+
+<script>
+(() => {
+  const root = document.documentElement, menu = document.querySelector('.menu-toggle'), list = document.getElementById('nav-list');
+  const subs = [...list.querySelectorAll('button[aria-expanded]')];
+  const closeSubs = keep => subs.forEach(b => { if (b !== keep) b.setAttribute('aria-expanded', 'false'); });
+  menu.addEventListener('click', () => menu.setAttribute('aria-expanded', String(list.classList.toggle('open'))));
+  subs.forEach(b => b.addEventListener('click', () => {
+    closeSubs(b);
+    b.setAttribute('aria-expanded', String(b.getAttribute('aria-expanded') !== 'true'));
+  }));
+  document.addEventListener('click', e => { if (!list.contains(e.target)) closeSubs(); });
+  list.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    const open = subs.find(b => b.getAttribute('aria-expanded') === 'true');
+    if (open) { closeSubs(); open.focus(); }
+  });
+  let size = 0;
+  const apply = () => { root.style.fontSize = size ? `${100 + size * 12.5}%` : ''; };
+  try { size = Math.max(-1, Math.min(4, Number(localStorage.getItem('size')) || 0)); } catch {}
+  apply();
+  document.querySelectorAll('[data-size]').forEach(b => b.addEventListener('click', () => {
+    const d = Number(b.dataset.size);
+    size = d ? Math.max(-1, Math.min(4, size + d)) : 0;
+    apply();
+    try { localStorage.setItem('size', size); } catch {}
+  }));
+})();
+</script>
+</body>
+</html>
