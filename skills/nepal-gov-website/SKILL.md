@@ -74,6 +74,18 @@ An office's own approved brand rules override 3 to 5, never 1 or 2.
 
 **Section title:** bold blue text with a 100px by 2px crimson rule under it. This is the most recognisable detail of the style.
 
+**Services:** tiles (`.tile`), never a list of underlined links, which looks like a sitemap and gives no order of importance.
+- The whole tile is one link: line icon in a pale blue disc, bold black title, one short grey line saying who it is for, arrow at the end.
+- Put the two or three most used services first in solid blue tiles (`.tiles.main`), chosen from the office's usage data when it exists. The rest are white. Avoid leaving one tile alone on a desktop row.
+- Use a different, meaningful icon for each service, hidden from screen readers. Low-bandwidth mode drops the icons and keeps the tiles.
+
+**Steps:** for a process ("how to apply"), use a numbered list (`<ol class="steps" role="list">`): solid blue discs joined by a thin line.
+- Add `.across` for three or four short steps on the homepage; it runs left to right on wide screens and down the page on phones. Use the plain version beside a form or for longer steps.
+- Each step is a short action, with one line of detail if needed. No border, arrow or hover, so steps never look like clickable tiles.
+- Numbers follow the page language: १ २ ३ in Nepali, 1 2 3 in English.
+
+**Links:** underline links inside sentences and stand-alone text links. Tiles, buttons, navigation, header tools and footer lists have no underline until hover.
+
 **Lists of notices:** title, BS date, file type and size, blue bar at the start edge. Newest first, filterable by type and year on the listing page.
 
 **Hero:** optional. Prefer one still image with real text beside it. If a slider is required: no autoplay, labelled buttons, 5 slides at most, text outside the image.
@@ -103,6 +115,7 @@ An office's own approved brand rules override 3 to 5, never 1 or 2.
 
 - [ ] Every required item in `references/content.md` has a page and an owner.
 - [ ] Any content is reachable in 3 clicks or fewer.
+- [ ] The two or three main tasks stand out on the homepage, and services are tiles, not a list of underlined links.
 - [ ] `lang` is correct, there is exactly one `h1`, and landmarks and a skip link are present.
 - [ ] Text contrast is at least 4.5:1; control borders and focus rings at least 3:1.
 - [ ] Everything works by keyboard and at 200% zoom; no sideways scroll at 320px.

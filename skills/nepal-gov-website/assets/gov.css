@@ -101,6 +101,35 @@ button, input { font: inherit; }
 .grid.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); }
 .card { padding: 20px; background: #fff; border: 1px solid var(--gov-line); border-radius: var(--gov-radius); }
 .card h3 { font-size: 1.125rem; font-weight: 600; }
+/* Services: the whole tile is one link. .main marks the two or three most used. */
+.tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 16px; }
+.tiles + .tiles { margin-top: 16px; }
+.tile { display: flex; align-items: center; gap: 16px; height: 100%; padding: 16px 20px; border: 1px solid #b9cbe8; border-radius: var(--gov-radius); background: #fff; color: #000; text-decoration: none; }
+.tile::after { content: ""; flex: none; width: 9px; height: 9px; margin-inline-start: auto; border: solid var(--gov-blue); border-width: 2px 2px 0 0; rotate: 45deg; }
+.tile:hover { border-color: var(--gov-blue); background: var(--gov-tint-2); color: #000; }
+.tile strong { display: block; font-size: 1.125rem; font-weight: 600; }
+.tile span span { color: var(--gov-muted); }
+.tile:hover span span { color: #000; }
+.tile svg { flex: none; width: 48px; height: 48px; padding: 11px; border-radius: 50%; background: var(--gov-tint-2); fill: none; stroke: var(--gov-blue); stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+.main .tile { padding-block: 28px; border-color: var(--gov-blue); background: var(--gov-blue); color: #fff; }
+.main .tile strong { font-size: 1.375rem; }
+.main .tile span span { color: #fff; }
+.main .tile::after { border-color: #fff; }
+.main .tile svg { width: 56px; height: 56px; background: #fff; }
+.main .tile:hover { background: var(--gov-blue-deep); }
+/* Numbered steps: discs joined by a line, never boxed like a tile. Down the page, or .across (3 or 4 short steps) on wide screens. */
+.steps { counter-reset: s; margin: 0; padding: 0; list-style: none; }
+.steps li { counter-increment: s; position: relative; min-height: 76px; padding: 12px 0 28px 64px; }
+.steps li:last-child { min-height: 48px; padding-bottom: 0; }
+.steps li::before { content: counter(s, var(--digits, devanagari)); position: absolute; z-index: 1; top: 0; left: 0; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--gov-blue); color: #fff; font-size: 1.375rem; font-weight: 700; line-height: 1; }
+.steps li:not(:last-child)::after { content: ""; position: absolute; top: 48px; bottom: 0; left: 23px; width: 2px; background: #b9cbe8; }
+.steps h3 { font-size: 1.125rem; font-weight: 600; }
+[lang="en"] { --digits: decimal; }
+@media (min-width: 768px) {
+  .steps.across { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); }
+  .steps.across li { padding: 64px 32px 0 0; }
+  .steps.across li:not(:last-child)::after { top: 23px; bottom: auto; left: 48px; right: 0; width: auto; height: 2px; }
+}
 .updates li { padding: 12px 16px; margin-bottom: 12px; background: #fff; border-inline-start: 4px solid var(--gov-blue); }
 .updates a { font-size: 1.125rem; font-weight: 600; color: #000; text-decoration: none; }
 .updates a:hover { color: var(--gov-blue); text-decoration: underline; }
@@ -119,6 +148,8 @@ th { background: var(--gov-tint-2); font-weight: 600; }
 .footer a { color: inherit; }
 .footer h2 { margin-bottom: 12px; font-size: 1.25rem; font-weight: 500; }
 .footer li { padding-block: 4px; }
+.tools a, .footer li a { text-decoration: none; }
+.tools a:hover, .footer li a:hover { text-decoration: underline; }
 .footer .legal { margin-top: 30px; padding-top: 16px; border-top: 1px solid rgb(255 255 255 / .4); }
 
 @media (max-width: 991px) {
