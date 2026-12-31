@@ -66,7 +66,8 @@ An office's own approved brand rules override 3 to 5, never 1 or 2.
 
 **Header**
 - Identity: emblem at left (about 86px wide), then three lines: `नेपाल सरकार`, office name (largest), address. Provinces and local levels show their own government's name.
-- Tools: Bikram Sambat date, text size, low-bandwidth link, language switch.
+- Tools: a slim pale bar (`.topbar`) above the identity band. Bikram Sambat date at left; low-bandwidth link, language switch and text size at right.
+- Text size: `A−`, `A`, `A+` as plain letters growing in size with thin dividers, no boxes, alone at the top right. Each has a 44px tap area sized in px, so it stays in place while the page text grows. Announce the new size and mark the button unavailable at the limit.
 - Federal: blue identity band, white navigation bar with black text. Local: white identity band with the office name in blue, dark blue navigation bar with white text.
 - Navigation: 7 items or fewer, one dropdown level, opened by click and keyboard. Search is always visible.
 

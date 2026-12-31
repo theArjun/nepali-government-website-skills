@@ -17,22 +17,25 @@
 <body>
 <a class="skip" href="#main">मुख्य सामग्रीमा जानुहोस्</a>
 <header>
+  <div class="topbar"><div class="wrap tools">
+    <div class="links">
+      <!-- Render the date on the server from an official Bikram Sambat table. -->
+      <span class="today">वि.सं. <time datetime="[YYYY-MM-DD]">[२०XX महिना गते, बार]</time></span>
+      <a href="?lite=1">न्यून ब्यान्डविथ</a>
+      <a href="/en/" lang="en" hreflang="en">English</a>
+    </div>
+    <span role="group" class="text-size" aria-label="अक्षरको आकार">
+      <button type="button" data-size="-1" aria-label="अक्षर सानो बनाउनुहोस्">A−</button>
+      <button type="button" data-size="0" aria-label="अक्षर सामान्य बनाउनुहोस्">A</button>
+      <button type="button" data-size="1" aria-label="अक्षर ठूलो बनाउनुहोस्">A+</button>
+    </span>
+    <span class="visually-hidden" role="status" id="size-status"></span>
+  </div></div>
   <div class="identity"><div class="wrap">
     <a class="brand" href="/">
       <!-- Emblem: use the office's official file, e.g. <img src="/emblem.svg" alt="नेपाल सरकारको निशान छाप" width="86" height="76"> -->
       <span><span>नेपाल सरकार</span><strong>[कार्यालयको नाम]</strong><span>[ठेगाना]</span></span>
     </a>
-    <div class="tools">
-      <!-- Render the date on the server from an official Bikram Sambat table. -->
-      <span>वि.सं. <time datetime="[YYYY-MM-DD]">[२०XX महिना गते, बार]</time></span>
-      <span role="group" aria-label="अक्षरको आकार">
-        <button type="button" data-size="-1" aria-label="अक्षर सानो बनाउनुहोस्">A−</button>
-        <button type="button" data-size="0" aria-label="अक्षर सामान्य बनाउनुहोस्">A</button>
-        <button type="button" data-size="1" aria-label="अक्षर ठूलो बनाउनुहोस्">A+</button>
-      </span>
-      <a href="?lite=1">न्यून ब्यान्डविथ</a>
-      <a href="/en/" lang="en" hreflang="en">English</a>
-    </div>
   </div></div>
   <nav class="nav" aria-label="मुख्य"><div class="wrap">
     <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-list">मेनु</button>
@@ -144,13 +147,17 @@
     if (open) { closeSubs(); open.focus(); }
   });
   let size = 0;
-  const apply = () => { root.style.fontSize = size ? `${100 + size * 12.5}%` : ''; };
+  const apply = () => {
+    root.style.fontSize = size ? `${100 + size * 12.5}%` : '';
+    document.querySelectorAll('[data-size]').forEach(b => b.setAttribute('aria-disabled', String({ '-1': -1, 1: 4 }[b.dataset.size] === size)));
+  };
   try { size = Math.max(-1, Math.min(4, Number(localStorage.getItem('size')) || 0)); } catch {}
   apply();
   document.querySelectorAll('[data-size]').forEach(b => b.addEventListener('click', () => {
     const d = Number(b.dataset.size);
     size = d ? Math.max(-1, Math.min(4, size + d)) : 0;
     apply();
+    document.getElementById('size-status').textContent = `अक्षरको आकार ${(100 + size * 12.5).toLocaleString('ne-NP')}%`;
     try { localStorage.setItem('size', size); } catch {}
   }));
 })();
