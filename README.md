@@ -1,5 +1,7 @@
 # Nepal government website skill
 
+[![skills.sh](https://skills.sh/b/theArjun/nepali-government-website-skills)](https://skills.sh/theArjun/nepali-government-website-skills)
+
 An agent skill that teaches AI coding agents how a Government of Nepal website should look, read and work. It is based on the 2078 BS website directive and on measurements of 365 live government sites.
 
 This is an independent project, not an official government standard.
