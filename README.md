@@ -9,10 +9,10 @@ This is an independent project, not an official government standard.
 With the [skills CLI](https://github.com/vercel-labs/skills), from the project where you want to use it:
 
 ```sh
-npx skills add /path/to/nepali-government-website-skills
+npx skills add theArjun/nepali-government-website-skills
 ```
 
-Once this repository is on GitHub, `npx skills add <owner>/<repo>` works too. Add `-g` to install for all projects, or `-a '*'` for every supported agent.
+Add `-g` to install for all projects, or `-a '*'` for every supported agent.
 
 By hand: copy `skills/nepal-gov-website` into your agent's skills folder. For an agent without skill support, tell it to read `skills/nepal-gov-website/SKILL.md`.
 
